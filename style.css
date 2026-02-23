@@ -71,6 +71,7 @@ body {
     margin-bottom: 8px;
     background: var(--primary-gradient);
     -webkit-background-clip: text;
+    background-clip: text;
     -webkit-text-fill-color: transparent;
 }
 
@@ -231,4 +232,16 @@ body {
         width: 100%;
         padding: 40px;
     }
+}
+
+/* 動畫 */
+.reveal {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
 }
